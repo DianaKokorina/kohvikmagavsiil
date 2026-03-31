@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <link rel="stylesheet" href="1.css">
+    <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magav Siil kohvik</title>
+	<link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container">
+        <a href="#" class="logo">
+            <img src="logo.png" alt="Magav Siil Logo" class="logo-img">Magav Siil
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about">Meist</a></li>
+            <li><a href="#menu">Menüü</a></li>
+            <li><a href="#booking">Broneerimine</a></li>
+            <li><a href="#contact">Asukoht</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container">
+        <p>✨ Narva kõige unisem nurgake ✨</p>
+        <h1>Magav Siil</h1>
+        <p>Soe jook, pehme iste ja täielik vaikus. Tule puhka meiega.</p>
+        <div class="hero-img-box"> 
+            <img src="main.png" alt="Hero">
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <div class="box">
+            <h2>Hubasus & Unistused</h2>
+            <p>Magav Siil on pesa neile, kes hindavad rahu ja head maitset.</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+					<img src="gal1.png" onclick="openPic(this.src)" alt="Galerii 1">
+				</div>
+				<div class="gallery-item">
+					<img src="gal2.png" onclick="openPic(this.src)" alt="Galerii 2">
+				</div>
+				<div class="gallery-item">
+					<img src="gal3.png" onclick="openPic(this.src)" alt="Galerii 3">
+				</div>
+				<div class="gallery-item">
+					<img src="gal4.png" onclick="openPic(this.src)" alt="Galerii 4">
+				</div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="menu-section" id="menu">
+    <div class="container">
+        <h2 class="menu-title">Siili Lemmikud</h2>
+        
+        <div class="menu-buttons">
+            <button class="tab-btn active" onclick="filterMenu('all', this)">Kõik head asjad</button>
+            <button class="tab-btn" onclick="filterMenu('joogid', this)">Joogid</button>
+            <button class="tab-btn" onclick="filterMenu('magus', this)">Magus uni</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+            
+            <div class="menu-category-divider" data-cat="joogid">Kohv</div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="espresso.png" onclick="openPic(this.src)" alt="Espresso">
+                <h3>Espresso</h3>
+                <p class="desc">Tugev ja puhas.</p>
+                <div class="price-badge">2.20€</div>
+            </div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="americano.png" onclick="openPic(this.src)" alt="Americano">
+                <h3>Americano</h3>
+                <p class="desc">Mahe must kohv sügava maitsega.</p>
+                <div class="price-badge">2.80€</div>
+            </div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="cappuccino.png" onclick="openPic(this.src)" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p class="desc">Siidine piimavaht ja tasakaalus maitse.</p>
+                <div class="price-badge">3.80€</div>
+            </div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="latte.png" onclick="openPic(this.src)" alt="Caffè Latte">
+                <h3>Caffè Latte</h3>
+                <p class="desc">Kreemine ja pehme.</p>
+                <div class="price-badge">4.20€</div>
+            </div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="ice.png" onclick="openPic(this.src)" alt="Jää Latte">
+                <h3>Jää Latte</h3>
+                <p class="desc">Värskendav külm piimakohv.</p>
+                <div class="price-badge">4.50€</div>
+            </div>
+
+            <div class="menu-category-divider" data-cat="joogid">Tee</div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="gray.png" onclick="openPic(this.src)" alt="Earl Grey">
+                <h3>Earl Grey</h3>
+                <p class="desc">Must tee bergamotiga.</p>
+                <div class="price-badge">3.50€</div>
+            </div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="green.png" onclick="openPic(this.src)" alt="Roheline Sencha">
+                <h3>Roheline Sencha</h3>
+                <p class="desc">Kerge ja värske roheline tee.</p>
+                <div class="price-badge">3.50€</div>
+            </div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="berry.png" onclick="openPic(this.src)" alt="Marjatee">
+                <h3>Marjatee</h3>
+                <p class="desc">Lõhnav marjane ürditee.</p>
+                <div class="price-badge">3.80€</div>
+            </div>
+
+            <div class="menu-category-divider" data-cat="joogid">Kokteilid</div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="night.png" onclick="openPic(this.src)" alt="Tähine Öö">
+                <h3>Tähine Öö</h3>
+                <p class="desc">Mustika и džinni kokteil.</p>
+                <div class="price-badge">7.90€</div>
+            </div>
+
+            <div class="menu-card" data-cat="joogid">
+                <img src="sunset.png" onclick="openPic(this.src)" alt="Siili Päikeseloojang">
+                <h3>Siili Päikeseloojang</h3>
+                <p class="desc">Apelsini и passioni kokteil rummiga.</p>
+                <div class="price-badge">8.20€</div>
+            </div>
+
+            <div class="menu-category-divider" data-cat="magus">Koogid</div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="cake1.png" onclick="openPic(this.src)" alt="Sinine Öö">
+                <h3>Sinine Öö</h3>
+                <p class="desc">Tumesinine glasuurkook tähtedega.</p>
+                <div class="price-badge">6.80€</div>
+            </div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="cake2.png" onclick="openPic(this.src)" alt="Šokolaadi Siil">
+                <h3>Šokolaadi Siil</h3>
+                <p class="desc">Kreemjas шokolaadikook kakaopuruga.</p>
+                <div class="price-badge">6.50€</div>
+            </div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="cake3.png" onclick="openPic(this.src)" alt="Juustukook">
+                <h3>New Yorgi juustukook</h3>
+                <p class="desc">Siidine и kreemine klassika.</p>
+                <div class="price-badge">5.80€</div>
+            </div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="cake4.png" onclick="openPic(this.src)" alt="Šokolaadikook">
+                <h3>Šokolaadikook</h3>
+                <p class="desc">Rikkalik и sügava kakaomaitsega.</p>
+                <div class="price-badge">5.50€</div>
+            </div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="cake5.png" onclick="openPic(this.src)" alt="Porgandikook">
+                <h3>Porgandikook</h3>
+                <p class="desc">Õrnalt vürtsikas кook toorjuustuga.</p>
+                <div class="price-badge">5.20€</div>
+            </div>
+
+            <div class="menu-category-divider" data-cat="magus">Magustoidud</div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="dessert1.png" onclick="openPic(this.src)" alt="Mustika Unenägu">
+                <h3>Mustika Unenägu</h3>
+                <p class="desc">Siidine vanillikreem mustikatega.</p>
+                <div class="price-badge">6.20€</div>
+            </div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="dessert2.png" onclick="openPic(this.src)" alt="Tiramisu">
+                <h3>Tiramisu</h3>
+                <p class="desc">Klassikaline kohvimagustoit.</p>
+                <div class="price-badge">5.50€</div>
+            </div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="dessert3.png" onclick="openPic(this.src)" alt="Panna Cotta">
+                <h3>Vanilli Panna Cotta</h3>
+                <p class="desc">Õrn и sametine marjakastmega.</p>
+                <div class="price-badge">5.40€</div>
+            </div>
+
+            <div class="menu-category-divider" data-cat="magus">Küpsetised</div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="croissant1.png" onclick="openPic(this.src)" alt="Siili Croissant">
+                <h3>Siili Croissant (suur)</h3>
+                <p class="desc">Suur käsitöö croissant siili kujuline.</p>
+                <div class="price-badge">5.90€</div>
+            </div>
+
+            <div class="menu-card" data-cat="magus">
+                <img src="croissant2.png" onclick="openPic(this.src)" alt="Croissant">
+                <h3>Croissant</h3>
+                <p class="desc">Värske и kihiline klassika.</p>
+                <div class="price-badge">3.20€</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="booking-section" id="booking">
+    <div class="container">
+        <h2 class="booking-title">Leia oma nurgake</h2>
+        <div class="booking-form-container">
+            <form id="bookForm">
+                <div class="form-group">
+                    <label class="form-label">Teie nimi</label>
+                    <input type="text" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Telefon</label>
+                    <input type="tel" class="form-input" required>
+                </div>
+                <div class="row">
+                    <div class="col-half">
+                        <label class="form-label">Kuupäev</label>
+                        <input type="date" class="form-input" required >
+                    </div>
+                    <div class="col-half">
+                        <label class="form-label">Aeg</label>
+                        <input type="time" class="form-input" required>
+                    </div>
+                </div>
+                <div class="form-group margin-top-20">
+                    <label class="form-label">Külaliste arv</label>
+                   <select class="form-select" required>
+    <option value="" disabled selected>Vali külaliste arv</option>
+    <option value="1">1 külaline</option>
+    <option value="2">2 külalist</option>
+    <option value="3">3 külalist</option>
+    <option value="4">4 külalist</option>
+    <option value="5">5+ külalist</option>
+</select>
+                </div>
+                <button type="submit" class="btn-book">Broneeri laud</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="contact-area" id="contact">
+    <div class="container">
+        <h2>Siili urg asub siin</h2>
+        
+        <div class="contact-grid">
+            <div class="map-box">
+				<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2031.9000602971046!2d28.161731561346308!3d59.38469478865622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sru!2see!4v1774878595281!5m2!1sru!2see" style="border:0; width:100%; height:100%;" allowfullscreen="" loading="lazy"></iframe>           
+			</div>
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3>Kontaktandmed</h3>
+                    <p>📍 Narva, Vana-Rakvere tn 66</p>
+                    <p>📞 +372 5123 4567</p>
+                    <p>✉️ hello@magavsiil.ee</p>
+               </div>
+
+                <div class="info-card">
+                    <h3>Lahtiolekuajad</h3>
+                    <div class="hours-row"><span>Esmaspäev - Reede</span> <span>7:00 - 19:00</span></div>
+                    <div class="hours-row"><span>Laupäev</span> <span>8:00 - 20:00</span></div>
+                    <div class="hours-row"><span>Pühapäev</span> <span>9:00 - 18:00</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Magav Siil</h3>
+                <p>Sinu soe peatuspaik öises Narvas.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Jälgi meid</h3>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                        <img src="instagram.png" alt="Instagram">
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                        <img src="facebook.png" alt="Facebook">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-copy">2026 Magav Siil Kohvik</p>
+    </div>
+</footer>
+
+<div id="imgModal" onclick="this.style.display='none'">
+    <img id="mImg" src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%271%27%20height%3D%271%27%3E%3C/svg%3E" alt="Suurendatud pilt">
+</div>
+
+<script src="2.js"></script>
+
+</body>
+</html>
